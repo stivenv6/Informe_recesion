@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-11-27",
+  "run_date": "2026-12-04",
   "data_through": "2026-10",
   "lagged_series": [
     "SPREAD (last: 2026-10)",
@@ -9,7 +9,7 @@
     "PPIACO_YOY (last: 2026-10)",
     "HOUST_YOY (last: 2026-10)"
   ],
-  "ensemble_probability": 9.01,
+  "ensemble_probability": 9.16,
   "bic_probability": 17.82,
   "ci_lower": 10.92,
   "ci_upper": 24.24,
@@ -20,7 +20,7 @@
     "Wright (Spread + FF)": 7.33,
     "BIC-Selected": 17.82,
     "Estrella-Mishkin": 8.06,
-    "Chauvet-Piger": 0.4
+    "Chauvet-Piger": 1.18
   },
   "bic_selected_features": [
     "SPREAD",
